@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL STAR by KUPPIYA LK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="landing-page" class="container landing">
+        <h1>Welcome to AL STAR by KUPPIYA LK!</h1>
+        <p class="subtitle">Track your progress, compete with friends, and achieve your academic goals.</p>
+        <ul class="features">
+            <li>📊 Visualize your marks and progress</li>
+            <li>🏆 Compete on leaderboards</li>
+            <li>📝 Add marks for past papers (2000-2025)</li>
+            <li>🔒 Secure, personalized student profiles</li>
+        </ul>
+        <button id="get-started-btn">Get Started</button>
+        <div class="testimonials">
+            <h3>What students say:</h3>
+            <blockquote>"mata godak loku uddw un me site ek weda krnn motivate wenna-kalpani kurunegala"</blockquote>
+        </div>
+        <div id="feedback-section" style="display:none;">
+            <h3>Top 10 Students: Leave Your Feedback</h3>
+            <textarea id="feedback-text" rows="3" placeholder="Share your thoughts..."></textarea>
+            <button id="submit-feedback">Submit Feedback</button>
+            <ul id="feedback-list"></ul>
+        </div>
+    </div>
+    <div class="container" id="main-app" style="display:none;">
+        <h1>AL STAR by KUPPIYA LK</h1>
+        <div id="login-section">
+            <h2>Login</h2>
+            <input type="text" id="name" placeholder="Name">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <button onclick="login()">Login</button>
+        </div>
+        <div id="marks-section" style="display:none;">
+            <h2>Add Marks</h2>
+            <input type="number" id="paper-year" placeholder="Past Paper Year (2000-2025)">
+            <input type="number" id="essay-mark" placeholder="Essay Mark">
+            <input type="number" id="mcq-mark" placeholder="MCQ Mark">
+            <button onclick="addMark()">Add Mark</button>
+            <h3>Your Marks</h3>
+            <ul id="marks-list"></ul>
+            <h3>Graphical Presentation</h3>
+            <canvas id="marksChart" width="400" height="200"></canvas>
+            <h3>Leaderboard</h3>
+            <ol id="leaderboard"></ol>
+            <h3>MCQ Leaderboard</h3>
+            <ol id="mcq-leaderboard"></ol>
+            <h3>Essay Leaderboard</h3>
+            <ol id="essay-leaderboard"></ol>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
